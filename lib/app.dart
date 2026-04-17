@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'screens/home_page.dart';
-import 'screens/profile_page.dart';
+import 'screens/profil_page.dart';
 
 class MyStoreApp extends StatelessWidget {
   const MyStoreApp({super.key});
